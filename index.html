@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Автотехцентр на Можайке — Одинцово, Можайское шоссе, 2б</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;color:#17191d;background:#f4f6f8;line-height:1.55;-webkit-font-smoothing:antialiased}
+.c{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:rgba(244,246,248,.94);backdrop-filter:blur(12px);padding:16px 0;border-bottom:1px solid #dce1e7;position:sticky;top:0;z-index:10}
+.hi{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-size:20px;font-weight:700;color:#111317;letter-spacing:-.2px}.logo span{color:#b85028;font-weight:600}
+.nav-r{display:flex;align-items:center;gap:12px}
+.tel{color:#111317;text-decoration:none;font-weight:600;font-size:14px}
+.btn-sm{background:#111317;color:#fff;padding:9px 18px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600}
+.hero{padding:65px 0 75px;border-bottom:1px solid #dce1e7;background:linear-gradient(180deg,#e9edf2 0%,#f4f6f8 100%)}
+.hero-grid{display:grid;grid-template-columns:1.3fr .9fr;gap:35px;align-items:center}
+.tag{display:inline-block;background:#dde3ea;color:#333c48;padding:5px 12px;border-radius:4px;font-size:12px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;margin-bottom:16px}
+.hero h1{font-size:36px;line-height:1.18;margin-bottom:16px;font-weight:700;color:#111317;letter-spacing:-.4px}
+.hero p{color:#4b525c;font-size:16px;margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:#111317;color:#f4f6f8;padding:15px 30px;border-radius:6px;text-decoration:none;font-weight:600;font-size:15px}
+.hero-card{background:#111317;color:#f4f6f8;padding:30px;border-radius:14px}
+.hero-card h3{font-size:20px;font-weight:600;margin-bottom:16px;color:#e07a55}
+.hc-row{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #262a33;font-size:14px}
+.hc-row span{color:#9ca3af}
+section{padding:70px 0}
+h2{font-size:29px;margin-bottom:10px;font-weight:700;color:#111317;letter-spacing:-.3px}
+.sub{color:#5a626e;margin-bottom:38px;font-size:15px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.card{background:#fff;padding:28px;border-radius:12px;border:1px solid #dce1e7}
+.step{font-size:12px;font-weight:700;color:#b85028;letter-spacing:1px;margin-bottom:8px;display:block}
+.card h3{font-size:18px;margin-bottom:8px;color:#111317}
+.card p{font-size:14px;color:#4b525c}
+.alt{background:#eaedf2;border-top:1px solid #dce1e7;border-bottom:1px solid #dce1e7}
+.srv{background:#fff;padding:20px 24px;border-radius:10px;border:1px solid #dce1e7;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.srv h4{font-size:16px;margin-bottom:3px}.srv span{font-size:13px;color:#5a626e}
+.price{font-weight:600;color:#111317;background:#f4f6f8;border:1px solid #dce1e7;padding:6px 12px;border-radius:6px;white-space:nowrap;font-size:14px}
+.promo{background:#b85028;color:#fff;border-radius:14px;padding:36px 32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}
+.promo h3{font-size:24px;font-weight:600;margin-bottom:6px}
+.promo p{color:#fae8e1;font-size:15px}
+.btn-w{background:#fff;color:#111317;padding:14px 28px;border-radius:6px;text-decoration:none;font-weight:600;font-size:14px;white-space:nowrap}
+details{background:#fff;border:1px solid #dce1e7;border-radius:10px;padding:18px 22px;margin-bottom:12px}
+summary{font-weight:600;font-size:16px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}
+summary::after{content:'+';font-size:20px;color:#b85028}
+details[open] summary::after{content:'−'}
+details p{margin-top:12px;font-size:14px;color:#4b525c;border-top:1px solid #eaedf2;padding-top:12px}
+.stars{color:#b85028;margin-bottom:10px;letter-spacing:2px}
+.foot-box{background:#111317;color:#f4f6f8;border-radius:16px;padding:48px 28px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.foot-box h2{color:#fff;margin-bottom:12px}
+.foot-box p{color:#9ca3af;margin-bottom:8px;font-size:15px}
+footer{text-align:center;padding:26px;font-size:13px;color:#68707c}
+@media(max-width:768px){.hero-grid,.foot-box{grid-template-columns:1fr}.hero h1{font-size:29px}.tel{display:none}}
+</style>
+</head>
+<body>
+<header><div class="c hi"><div class="logo">Автотехцентр <span>на Можайке</span></div><div class="nav-r"><a href="tel:+79399007575" class="tel">+7 (939) 900-75-75</a><a href="https://wa.me" class="btn-sm" target="_blank">Записаться</a></div></div></header>
+<div class="hero"><div class="c hero-grid"><div><div class="tag">Одинцово • Можайское шоссе, 2б</div><h1>Слесарный и кузовной ремонт автомобилей</h1><p>Компьютерная диагностика, плановое ТО, ремонт двигателя, ходовой части и автоэлектрики. Обслуживаем частные автомобили и корпоративные парки.</p><a href="https://wa.me" class="btn" target="_blank">Рассчитать ремонт в WhatsApp →</a></div><div class="hero-card"><h3>Информация о техцентре</h3><div class="hc-row"><span>Рейтинг Яндекс</span><b>★ 4.7 на Яндекс Картах</b></div><div class="hc-row"><span>Адрес</span><b>Можайское шоссе, 2б</b></div><div class="hc-row"><span>График работы</span><b>Ежедневно 09:00–21:00</b></div><div class="hc-row" style="border:none"><span>Оплата</span><b>Физлица и юрлица (безнал)</b></div></div></div></div>
+<section><div class="c"><h2>Услуги и стоимость работ</h2><p class="sub">Честная диагностика без навязывания лишних деталей и скрытых доплат</p><div class="grid2"><div class="srv"><div><h4>Компьютерная диагностика</h4><span>Чтение ошибок, проверка электронных систем</span></div><div class="price">от 1 000 ₽</div></div><div class="srv"><div><h4>Плановое ТО и замена масла</h4><span>Замена масел, фильтров и технических жидкостей</span></div><div class="price">от 1 500 ₽</div></div><div class="srv"><div><h4>Ремонт ходовой части</h4><span>Подвеска, тормозная система, рулевое управление</span></div><div class="price">от 1 200 ₽</div></div><div class="srv"><div><h4>Ремонт двигателя и КПП</h4><span>Диагностика, замена комплекта ГРМ, сцепления</span></div><div class="price">от 3 500 ₽</div></div><div class="srv"><div><h4>Кузовной ремонт и покраска</h4><span>Локальная покраска, полировка, устранение вмятин</span></div><div class="price">от 4 000 ₽</div></div><div class="srv"><div><h4>Автоэлектрика</h4><span>Поиск неисправностей проводки, установка допов</span></div><div class="price">от 1 500 ₽</div></div></div></div></section>
+<section style="padding-top:0"><div class="c"><div class="promo"><div><h3>Предварительный расчет за 10 минут</h3><p>Напишите марку авто и опишите проблему в WhatsApp — сориентируем по цене работ и запчастей</p></div><a href="https://wa.me" class="btn-w" target="_blank">Узнать стоимость в WhatsApp</a></div></div></section>
+<section class="alt"><div class="c"><h2>Как строится работа в сервисе</h2><p class="sub">Прозрачный процесс от приемки автомобиля до выдачи с гарантией</p><div class="grid3"><div class="card"><span class="step">ШАГ 01</span><h3>Осмотр и диагностика</h3><p>Мастер проверяет автомобиль на подъемнике или оборудовании и выявляет точную причину неисправности.</p></div><div class="card"><span class="step">ШАГ 02</span><h3>Согласование сметы</h3><p>Фиксируем стоимость работ и запчастей до начала ремонта — без вашего согласия ничего не меняем.</p></div><div class="card"><span class="step">ШАГ 03</span><h3>Ремонт и проверка</h3><p>Выполняем работы точно в срок, проверяем все узлы и выдаем автомобиль с гарантией.</p></div></div></div></section>
+<section><div class="c"><h2>Частые вопросы автовладельцев</h2><p class="sub">Нажмите на вопрос, чтобы раскрыть ответ</p><details><summary>Можно ли приехать со своими запчастями?</summary><p>Да, вы можете привезти свои детали или доверить подбор нам — мы заказываем оригинальные запчасти и проверенные аналоги у надежных поставщиков.</p></details><details><summary>Работаете ли вы с организациями по безналичному расчету?</summary><p>Да, обслуживаем корпоративные автопарки и коммерческий транспорт по договору с предоставлением всех закрывающих документов.</p></details><details><summary>Как быстро можно попасть на диагностику?</summary><p>Напишите нам в WhatsApp или позвоните по телефону — подберем ближайшее свободное окно в день обращения или на удобное для вас время.</p></details></div></section>
+<section style="padding-top:0"><div class="c"><h2>Отзывы водителей из Одинцово</h2><p class="sub">Реальные оценки клиентов на Яндекс Картах</p><div class="grid3"><div class="card"><div class="stars">★★★★★</div><p>«Отличный сервис! Быстро нашли причину стука в подвеске, запчасти заказали сами по адекватной цене. Всё сделали точно в срок.»</p><br><b>Алексей М. • Яндекс Карты</b></div><div class="card"><div class="stars">★★★★★</div><p>«Обслуживаю здесь рабочий автомобиль уже второй год. Мастера толковые, лишнего не накручивают, всё показывают на подъемнике.»</p><br><b>Дмитрий К. • Яндекс Карты</b></div><div class="card"><div class="stars">★★★★★</div><p>«Делали кузовной ремонт после небольшого ДТП. В цвет попали идеально, зазоры ровные. Рекомендую этот техцентр.»</p><br><b>Сергей В. • Яндекс Карты</b></div></div></div></section>
