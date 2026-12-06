@@ -26,17 +26,20 @@ header{background:rgba(244,246,248,.94);backdrop-filter:blur(12px);padding:16px 
 .hc-row span{color:#9ca3af}
 section{padding:70px 0}
 h2{font-size:29px;margin-bottom:10px;font-weight:700;color:#111317;letter-spacing:-.3px}
-.sub{color:#5a626e;margin-bottom:38px;font-size:15px}
+.sub{color:#5a626e;margin-bottom:26px;font-size:15px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tab{background:#fff;border:1px solid #cfd6df;color:#17191d;padding:8px 15px;border-radius:6px;font-size:13px;font-weight:600;cursor:pointer}
+.tab.active{background:#111317;color:#fff;border-color:#111317}
 .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
 .card{background:#fff;padding:28px;border-radius:12px;border:1px solid #dce1e7}
 .step{font-size:12px;font-weight:700;color:#b85028;letter-spacing:1px;margin-bottom:8px;display:block}
 .card h3{font-size:18px;margin-bottom:8px;color:#111317}
 .card p{font-size:14px;color:#4b525c}
 .alt{background:#eaedf2;border-top:1px solid #dce1e7;border-bottom:1px solid #dce1e7}
-.srv{background:#fff;padding:20px 24px;border-radius:10px;border:1px solid #dce1e7;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.srv h4{font-size:16px;margin-bottom:3px}.srv span{font-size:13px;color:#5a626e}
-.price{font-weight:600;color:#111317;background:#f4f6f8;border:1px solid #dce1e7;padding:6px 12px;border-radius:6px;white-space:nowrap;font-size:14px}
+.srv{background:#fff;padding:18px 22px;border-radius:10px;border:1px solid #dce1e7;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.srv h4{font-size:15px;margin-bottom:3px}.srv span{font-size:12px;color:#5a626e}
+.price{font-weight:600;color:#111317;background:#f4f6f8;border:1px solid #dce1e7;padding:6px 11px;border-radius:6px;white-space:nowrap;font-size:13px}
 .promo{background:#b85028;color:#fff;border-radius:14px;padding:36px 32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}
 .promo h3{font-size:24px;font-weight:600;margin-bottom:6px}
 .promo p{color:#fae8e1;font-size:15px}
@@ -56,10 +59,30 @@ footer{text-align:center;padding:26px;font-size:13px;color:#68707c}
 </head>
 <body>
 <header><div class="c hi"><div class="logo">Автотехцентр <span>на Можайке</span></div><div class="nav-r"><a href="tel:+79399007575" class="tel">+7 (939) 900-75-75</a><a href="tel:+79399007575" class="btn-sm">Позвонить</a></div></div></header>
-<div class="hero"><div class="c hero-grid"><div><div class="tag">Одинцово • Можайское шоссе, 2б</div><h1>Слесарный и кузовной ремонт автомобилей</h1><p>Компьютерная диагностика, плановое ТО, ремонт двигателя, ходовой части и автоэлектрики. Обслуживаем частные автомобили и корпоративные парки.</p><a href="tel:+79399007575" class="btn">Рассчитать ремонт по телефону →</a></div><div class="hero-card"><h3>Информация о техцентре</h3><div class="hc-row"><span>Рейтинг Яндекс</span><b>★ 4.7 на Яндекс Картах</b></div><div class="hc-row"><span>Адрес</span><b>Можайское шоссе, 2б</b></div><div class="hc-row"><span>График работы</span><b>Ежедневно 09:00–21:00</b></div><div class="hc-row" style="border:none"><span>Оплата</span><b>Физлица и юрлица (безнал)</b></div></div></div></div>
-<section><div class="c"><h2>Услуги и стоимость работ</h2><p class="sub">Честная диагностика без навязывания лишних деталей и скрытых доплат</p><div class="grid2"><div class="srv"><div><h4>Компьютерная диагностика</h4><span>Чтение ошибок, проверка электронных систем</span></div><div class="price">от 1 000 ₽</div></div><div class="srv"><div><h4>Плановое ТО и замена масла</h4><span>Замена масел, фильтров и технических жидкостей</span></div><div class="price">от 1 500 ₽</div></div><div class="srv"><div><h4>Ремонт ходовой части</h4><span>Подвеска, тормозная система, рулевое управление</span></div><div class="price">от 1 200 ₽</div></div><div class="srv"><div><h4>Ремонт двигателя и КПП</h4><span>Диагностика, замена комплекта ГРМ, сцепления</span></div><div class="price">от 3 500 ₽</div></div><div class="srv"><div><h4>Кузовной ремонт и покраска</h4><span>Локальная покраска, полировка, устранение вмятин</span></div><div class="price">от 4 000 ₽</div></div><div class="srv"><div><h4>Автоэлектрика</h4><span>Поиск неисправностей проводки, установка допов</span></div><div class="price">от 1 500 ₽</div></div></div></div></section>
+<div class="hero"><div class="c hero-grid"><div><div class="tag">Одинцово • Можайское шоссе, 2б</div><h1>Слесарный и кузовной ремонт автомобилей</h1><p>Полный комплекс услуг: шиномонтаж, сход-развал, плановое ТО, диагностика и ремонт ходовой части, рулевого управления, электрики и двигателя.</p><a href="tel:+79399007575" class="btn">Рассчитать ремонт по телефону →</a></div><div class="hero-card"><h3>Информация о техцентре</h3><div class="hc-row"><span>Рейтинг Яндекс</span><b>★ 4.7 на Яндекс Картах</b></div><div class="hc-row"><span>Адрес</span><b>Можайское шоссе, 2б</b></div><div class="hc-row"><span>График работы</span><b>Ежедневно 09:00–21:00</b></div><div class="hc-row" style="border:none"><span>Оплата</span><b>Физлица и юрлица (безнал)</b></div></div></div></div>
+<section><div class="c"><h2>Каталог услуг и прайс-лист</h2><p class="sub">Выберите категорию работ, чтобы посмотреть подробные расценки</p>
+<div class="tabs">
+<button class="tab active" onclick="flt('all',this)">Все категории</button>
+<button class="tab" onclick="flt('tire',this)">Шиномонтаж и Сход-Развал</button>
+<button class="tab" onclick="flt('to',this)">ТО и Двигатель</button>
+<button class="tab" onclick="flt('susp',this)">Ходовая и Тормоза</button>
+<button class="tab" onclick="flt('steer',this)">Рулевое и Электрика</button>
+</div>
+<div class="grid2" id="srv-list">
+<div class="srv" data-cat="tire"><div><h4>Комплекс «Переобувка» 4 колеса</h4><span>Легковой авто D12–D22 (снятие, монтаж, балансировка)</span></div><div class="price">от 2 250 ₽</div></div>
+<div class="srv" data-cat="tire"><div><h4>Сезонное хранение шин</h4><span>Хранение комплекта колес с соблюдением норм</span></div><div class="price">3 500 ₽</div></div>
+<div class="srv" data-cat="tire"><div><h4>Сход-Развал (легковой авто)</h4><span>Диагностика — 1 000 ₽, 1 ось — 2 000 ₽, 2 оси — 2 500 ₽</span></div><div class="price">от 1 000 ₽</div></div>
+<div class="srv" data-cat="tire"><div><h4>Сход-Развал (Джип, Кроссовер, Микроавтобус)</h4><span>Регулировка углов установки колес на стенде</span></div><div class="price">3 000 ₽</div></div>
+<div class="srv" data-cat="to"><div><h4>Замена масла в ДВС</h4><span>Замена моторного масла и масляного фильтра</span></div><div class="price">от 1 000 ₽</div></div>
+<div class="srv" data-cat="to"><div><h4>Замена генератора / стартера</h4><span>Снятие и установка узлов, замена ремня генератора</span></div><div class="price">от 2 500 ₽</div></div>
+<div class="srv" data-cat="to"><div><h4>Ремонт двигателя и замена ГРМ</h4><span>Замена ремня/цепи ГРМ, регулировка клапанов, прокладки</span></div><div class="price">по запросу</div></div>
+<div class="srv" data-cat="to"><div><h4>Подбор и доставка автозапчастей</h4><span>Оригинальные детали и проверенные аналоги под заказ</span></div><div class="price">от 1 000 ₽</div></div>
+<div class="srv" data-cat="susp"><div><h4>Диагностика ходовой части</h4><span>Комплексная проверка всех узлов подвески на подъемнике</span></div><div class="price">от 1 000 ₽</div></div>
+<div class="srv" data-cat="susp"><div><h4>Ремонт тормозной системы</h4><span>Замена колодок, тормозных дисков, суппортов и жидкости</span></div><div class="price">от 1 200 ₽</div></div>
+<div class="srv" data-cat="steer"><div><h4>Компьютерная диагностика</h4><span>Чтение и расшифровка ошибок всех систем авто</span></div><div class="price">от 1 500 ₽</div></div>
+<div class="srv" data-cat="steer"><div><h4>Замена рулевой тяги / наконечника</h4><span>Замена элементов рулевого привода</span></div><div class="price">от 1 000 ₽</div></div>
+<div class="srv" data-cat="steer"><div><h4>Замена насоса ГУР</h4><span>Снятие, установка и прокачка системы гидроусилителя</span></div><div class="price">от 2 500 ₽</div></div>
+<div class="srv" data-cat="steer"><div><h4>Ремонт и замена рулевой рейки</h4><span>Замена рейки — от 7 000 ₽, ремонт снятой рейки — от 8 000 ₽</span></div><div class="price">от 7 000 ₽</div></div>
+<div class="srv" data-cat="steer"><div><h4>Автоэлектрика и стеклоочистители</h4><span>Замена предохранителя — от 50 ₽, моторчика омывателя — от 1 000 ₽</span></div><div class="price">от 50 ₽</div></div>
+</div></div></section>
 <section style="padding-top:0"><div class="c"><div class="promo"><div><h3>Предварительный расчет по телефону</h3><p>Позвоните мастеру — сориентируем по стоимости работ и наличию запчастей за 5 минут</p></div><a href="tel:+79399007575" class="btn-w">Позвонить в техцентр</a></div></div></section>
-<section class="alt"><div class="c"><h2>Как строится работа в сервисе</h2><p class="sub">Прозрачный процесс от приемки автомобиля до выдачи с гарантией</p><div class="grid3"><div class="card"><span class="step">ШАГ 01</span><h3>Осмотр и диагностика</h3><p>Мастер проверяет автомобиль на подъемнике или оборудовании и выявляет точную причину неисправности.</p></div><div class="card"><span class="step">ШАГ 02</span><h3>Согласование сметы</h3><p>Фиксируем стоимость работ и запчастей до начала ремонта — без вашего согласия ничего не меняем.</p></div><div class="card"><span class="step">ШАГ 03</span><h3>Ремонт и проверка</h3><p>Выполняем работы точно в срок, проверяем все узлы и выдаем автомобиль с гарантией.</p></div></div></div></section>
-<section><div class="c"><h2>Частые вопросы автовладельцев</h2><p class="sub">Нажмите на вопрос, чтобы раскрыть ответ</p><details><summary>Можно ли приехать со своими запчастями?</summary><p>Да, вы можете привезти свои детали или доверить подбор нам — мы заказываем оригинальные запчасти и проверенные аналоги у надежных поставщиков.</p></details><details><summary>Работаете ли вы с организациями по безналичному расчету?</summary><p>Да, обслуживаем корпоративные автопарки и коммерческий транспорт по договору с предоставлением всех закрывающих документов.</p></details><details><summary>Как быстро можно попасть на диагностику?</summary><p>Позвоните нам по телефону — подберем ближайшее свободное окно в день обращения или на удобное для вас время.</p></details></div></section>
-<section style="padding-top:0"><div class="c"><h2>Отзывы водителей из Одинцово</h2><p class="sub">Реальные оценки клиентов на Яндекс Картах</p><div class="grid3"><div class="card"><div class="stars">★★★★★</div><p>«Отличный сервис! Быстро нашли причину стука в подвеске, запчасти заказали сами по адекватной цене. Всё сделали точно в срок.»</p><br><b>Алексей М. • Яндекс Карты</b></div><div class="card"><div class="stars">★★★★★</div><p>«Обслуживаю здесь рабочий автомобиль уже второй год. Мастера толковые, лишнего не накручивают, всё показывают на подъемнике.»</p><br><b>Дмитрий К. • Яндекс Карты</b></div><div class="card"><div class="stars">★★★★★</div><p>«Делали кузовной ремонт после небольшого ДТП. В цвет попали идеально, зазоры ровные. Рекомендую этот техцентр.»</p><br><b>Сергей В. • Яндекс Карты</b></div></div></div></section>
-<section style="padding-top:0"><div class="c"><div class="foot-box"><div><h2>Запишитесь на обслуживание</h2><p><strong style="color:#fff">Адрес:</strong> г. Одинцово, Можайское шоссе, 2б</p><p><strong style="color:#fff">Режим работы:</strong> Ежедневно с 09:00 до 21:00</p><p><strong style="color:#fff">Телефон:</strong> <a href="tel:+79399007575" style="color:#e07a55;text-decoration:none;font-weight:600">+7 (939) 900-75-75</a></p></div><div style="text-align:center"><a href="tel:+79399007575" class="btn" style="background:#e07a55;color:#111317;width:100%;justify-content:center">Позвонить в сервис →</a></div></div></div></section>
